@@ -113,5 +113,34 @@
 ## Product category popularity
 ## Customer engagement trends
 
- 7. Machine Learning Approach
+##  7. Algorithm - 
+
+## Clustering Algorithm 
+
+## K-Means Clustering
+
+## Steps:
+
+## Feature scaling
+## Determining optimal clusters using Elbow Method
+## Applying K-Means clustering
+## Assigning cluster labels to customers
+
+## 8. Key Outcomes- 
+
+## The model successfully segmented customers into distinct clusters based on behaviour, enabling:
+
+## Identification of high-value customers
+## Detection of low engagement users
+## Better customer targeting
+## Improved marketing personalization
+
+## 9. Business Impact- 
+
+## The segmentation model helps businesses:
+
+## Design targeted marketing campaigns
+## Improve customer retention
+## Increase sales conversion
+## Optimize marketing budget allocation
 
